@@ -12,4 +12,4 @@ def factorial(n):
     return multiplication
 
 """Ввести значение факториала, вместо your_n"""
-print(factorial(0))
+print(factorial(your_n))
